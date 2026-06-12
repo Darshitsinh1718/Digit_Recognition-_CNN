@@ -168,7 +168,7 @@ The predicted output was successfully displayed on the Nexys A7 seven-segment di
 
 📄 **Project Report**
 
-[View Full Project Report](./CNN_Based_Handwritten_Digit_recognizer.pdf)
+[View Full Project Report](./CNN_Based_Handwritten_Digit_Recognizer.pdf)
 
 ---
 
