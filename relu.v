@@ -1,0 +1,8 @@
+module relu (
+    input signed [31:0] in,
+    output signed [31:0] out
+);
+
+assign out = (in > 0) ? in : 0;
+
+endmodule
