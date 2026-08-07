@@ -212,4 +212,12 @@ Indian Institute of Information Technology Vadodara (IIITV)
 
 GitHub: https://github.com/Darshitsinh1718
 
+
+**Daksh**
+
+B.Tech Computer Science and Engineering  
+Indian Institute of Information Technology Vadodara (IIITV)
+
+GitHub: https://github.com/dakshshakyaa
+
 ---
